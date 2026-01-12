@@ -1,0 +1,15 @@
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos grandes
+*.zip
+*.tar.gz
+*.mp4
+*.mov
+
+# Dependencias
+node_modules/
+env/
+venv/
+
